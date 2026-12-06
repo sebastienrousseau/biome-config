@@ -1,6 +1,6 @@
 # Maintainer: Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 pkgname=nodejs-sebastienrousseau-biome-config
-pkgver=0.0.9
+pkgver=0.0.10
 pkgrel=1
 pkgdesc="Shareable Biome configuration rules for ultra-fast Rust-based linting and formatting"
 arch=('any')
