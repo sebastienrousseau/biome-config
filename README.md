@@ -68,9 +68,9 @@ the same names. To install every web preset in the family at once, use
 
 ## Requirements
 
-- Node.js 20.0.0 or later. CI runs Node.js 20, 22 and 24 on Linux, macOS and
+-  Node.js 20.0.0 or later. CI runs Node.js 20, 22 and 24 on Linux, macOS and
   Windows.
-- [Biome](https://biomejs.dev/) 2
+-  [Biome](https://biomejs.dev/) 2
 
 ---
 
@@ -206,10 +206,10 @@ are signed, and the release key is in [`KEYS.asc`](KEYS.asc):
 
 ## Stability guarantees
 
-- **Versions** move in `0.0.1` steps, together with the rest of the family.
-- **Rules:** below 0.1.0 any release may change what is reported in your code. The
+-  **Versions** move in `0.0.1` steps, together with the rest of the family.
+-  **Rules:** below 0.1.0 any release may change what is reported in your code. The
   changelog names each change.
-- **Node.js 20.0.0** is the minimum. It rises only when an older version reaches the
+-  **Node.js 20.0.0** is the minimum. It rises only when an older version reaches the
   end of its support, and the changelog says so.
 
 ---
