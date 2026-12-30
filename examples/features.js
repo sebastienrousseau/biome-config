@@ -19,15 +19,16 @@ console.log("  ✓ Official Biome schema declared:", config.$schema);
 
 // 2. Import Organization Feature
 console.log("[Feature 2: Import Organization]");
-assert(config.organizeImports && config.organizeImports.enabled === true);
-console.log("  ✓ organizeImports.enabled =", config.organizeImports.enabled);
+const { organizeImports } = config.assist.actions.source;
+assert(organizeImports === "on");
+console.log("  ✓ assist.actions.source.organizeImports =", organizeImports);
 
 // 3. Linter Core Feature
 console.log("[Feature 3: Linter Core & Presets]");
 assert(config.linter && config.linter.enabled === true);
-assert(config.linter.rules && config.linter.rules.recommended === true);
+assert(config.linter.rules && config.linter.rules.preset === "recommended");
 console.log("  ✓ linter.enabled =", config.linter.enabled);
-console.log("  ✓ linter.rules.recommended =", config.linter.rules.recommended);
+console.log("  ✓ linter.rules.preset =", config.linter.rules.preset);
 
 // 4. Complexity Rules Feature
 console.log("[Feature 4: Complexity Rules]");

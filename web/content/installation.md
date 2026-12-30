@@ -62,25 +62,25 @@ Install `@sebastienrousseau/biome-config` as a development dependency using your
 ## npm
 
 ```bash
-npm install --save-dev @sebastienrousseau/biome-config
+npm install --save-dev @sebastienrousseau/biome-config @biomejs/biome
 ```
 
 ## pnpm
 
 ```bash
-pnpm add -D @sebastienrousseau/biome-config
+pnpm add -D @sebastienrousseau/biome-config @biomejs/biome
 ```
 
 ## yarn
 
 ```bash
-yarn add -D @sebastienrousseau/biome-config
+yarn add -D @sebastienrousseau/biome-config @biomejs/biome
 ```
 
 ## bun
 
 ```bash
-bun add -d @sebastienrousseau/biome-config
+bun add -d @sebastienrousseau/biome-config @biomejs/biome
 ```
 
 ## From Source

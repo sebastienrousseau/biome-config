@@ -8,7 +8,7 @@ An exhaustive overview covering **100% of the features, rules, and capabilities*
 
 | Feature | Scope | Status | Guarantee |
 | :--- | :--- | :--- | :--- |
-| **Schema Validation** | Global | Active | Conforms to Biome v1.8.0 JSON Schema |
+| **Schema Validation** | Global | Active | Conforms to the Biome 2 JSON schema |
 | **Automated Import Organization** | Module Imports | Active | Deterministic grouping & alphabetical sorting |
 | **Rust-Powered Linting** | AST Analysis | Active | Sub-millisecond rule evaluation |
 | **Recommended Rule Baseline** | Correctness | Active | Upstream recommended checks enabled |
@@ -24,9 +24,9 @@ An exhaustive overview covering **100% of the features, rules, and capabilities*
 
 ## 1. Schema Validation
 
-Declared via `$schema`: `"https://biomejs.dev/schemas/1.8.0/schema.json"`. Guarantees instant IDE validation, autocomplete for all fields, and configuration linting directly in developer workstations.
+Declared via `$schema`: `"https://biomejs.dev/schemas/2.5.12/schema.json"`. Guarantees instant IDE validation, autocomplete for all fields, and configuration linting directly in developer workstations.
 
-## 2. Import Organization (`organizeImports`)
+## 2. Import Organization (`assist`)
 
 Biome organizes and sorts imports automatically without external plugins like Prettier import-sorter. It groups external packages and relative imports with zero runtime latency.
 

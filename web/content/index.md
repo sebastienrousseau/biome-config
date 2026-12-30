@@ -49,7 +49,7 @@ cta_secondary: "Reference Guide"
 start_h: "Start with one command"
 start_lead: "Install with your favourite package manager and extend in seconds."
 snippet_caption: "Install @sebastienrousseau/biome-config"
-snippet_code: "npm install --save-dev @sebastienrousseau/biome-config"
+snippet_code: "npm install --save-dev @sebastienrousseau/biome-config @biomejs/biome"
 features_h: "Key capabilities"
 features_lead: "Engineered for consistency, performance, and strict typing."
 f1_h: "Zero Runtime Dependencies"
@@ -120,8 +120,7 @@ Create or update your `biome.json` file at the root of your project to extend th
 
 ```json
 {
-  "$schema": "https://biomejs.dev/schemas/1.9.4/schema.json",
-  "extends": ["@sebastienrousseau/biome-config"]
+  "extends": ["./node_modules/@sebastienrousseau/biome-config/biome.json"]
 }
 ```
 
