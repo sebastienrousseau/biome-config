@@ -7,8 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- CI checks that the README keeps the portfolio template's sections.
+
+### Changed
+
+- The README follows the portfolio template, and its logo comes from cloudcdn.pro.
+
+### Removed
+
+- **Breaking:** the JavaScript export no longer has `organizeImports` and
+  `linter.rules.recommended`, the Biome 1 settings that Biome 2 rejects. It has
+  `assist.actions.source.organizeImports` and `linter.rules.preset` instead.
+
 ### Fixed
 
+- The JavaScript export is now the content of `biome.json`, so Biome 2 accepts it.
+- The documentation site extends `biome.json` by path. Biome could not load the
+  package name it showed before.
 - The documentation header no longer shows a second search button that did
   nothing: the site's security policy blocks its inline script. The working
   search button, Ctrl+K and Cmd+K are unchanged.

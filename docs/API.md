@@ -6,18 +6,18 @@ Comprehensive schema, type definitions, and exported properties reference for `@
 
 ## Configuration Schema
 
-The exported object adheres strictly to the official Biome configuration schema (`https://biomejs.dev/schemas/1.8.0/schema.json`).
+The exported object is the content of `biome.json`, and follows the official Biome configuration schema (`https://biomejs.dev/schemas/2.5.12/schema.json`).
 
 ```typescript
 export interface BiomeConfig {
   $schema: string;
-  organizeImports: {
-    enabled: boolean;
+  assist: {
+    actions: { source: { organizeImports: "on" | "off" } };
   };
   linter: {
     enabled: boolean;
     rules: {
-      recommended: boolean;
+      preset: "recommended";
       complexity: {
         noExtraBooleanCast: "off" | "warn" | "error";
       };
@@ -46,21 +46,21 @@ export interface BiomeConfig {
 ### 1. `$schema`
 
 - **Type**: `string`
-- **Default**: `"https://biomejs.dev/schemas/1.8.0/schema.json"`
+- **Default**: `"https://biomejs.dev/schemas/2.5.12/schema.json"`
 - **Purpose**: Enables rich IDE auto-completion, hover tooltips, and schema validation in VS Code, JetBrains, and other editor environments.
 
-### 2. `organizeImports`
+### 2. `assist`
 
 Controls automated import sorting and grouping.
 
-- `organizeImports.enabled` (`boolean`): Set to `true` to sort imports deterministically on save and during lint passes.
+- `assist.actions.source.organizeImports` (`"on"`): Sorts imports when Biome's assist runs, for example in `biome check --write`.
 
 ### 3. `linter`
 
 Controls Biome's static analysis engine.
 
 - `linter.enabled` (`boolean`): Master switch for the linting engine. Set to `true`.
-- `linter.rules.recommended` (`boolean`): When `true`, activates all upstream Biome recommended diagnostic rules.
+- `linter.rules.preset` (`"recommended"`): Turns on Biome's recommended rules.
 - `linter.rules.complexity.noExtraBooleanCast` (`"error"`): Flags redundant boolean casts (e.g. `Boolean(!!x)`) to simplify logical expressions.
 - `linter.rules.correctness.noUnusedVariables` (`"error"`): Enforces variable usage; prevents unused declarations and dead state accumulation.
 - `linter.rules.style.useConst` (`"error"`): Requires `const` declarations for variables that are never reassigned after initialisation.

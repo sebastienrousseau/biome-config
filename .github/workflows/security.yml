@@ -17,7 +17,7 @@ permissions:
 jobs:
   security:
     name: Supply chain
-    uses: sebastienrousseau/config/.github/workflows/reusable-security.yml@991443fb00eed46d081c77a5a0d86b2a5c08d161 # main
+    uses: sebastienrousseau/config/.github/workflows/reusable-security.yml@da8f3e3b7657f4baa1766b71fcc274af4f2b00f5 # v0.0.12
     permissions:
       contents: read
       security-events: write
